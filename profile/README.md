@@ -12,7 +12,7 @@
   <a href="https://linkedin.com/in/dcdavidev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/dcdavidev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://medium.com/@dcdavidev"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://youtube.com/@dcdavidev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://youtube.com/@meldincomusic"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
 ---
@@ -49,8 +49,10 @@ const dave = {
   </a>
   <br />
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,githubactions&perline=8" alt="DevOps & tooling" />
+    <img src="https://skillicons.dev/icons?i=docker,nginx,vercel,git,github,githubactions&perline=8" alt="DevOps & tooling" />
   </a>
+  <br />
+  <a href="https://turborepo.dev"><img src="https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white" alt="Turborepo" /></a>
 </p>
 
 <table align="center">
@@ -62,9 +64,47 @@ const dave = {
   <tr>
     <td>React · Vite · TypeScript</td>
     <td>Node.js · Express · Prisma · PostgreSQL</td>
-    <td>Docker · Kubernetes · Nginx · GitHub Actions</td>
+    <td>Docker · Nginx · Vercel · Turborepo · GitHub Actions</td>
   </tr>
 </table>
+
+---
+
+### `$ ls ~/projects`
+
+#### 🧙‍♂️ [spellbook](https://github.com/dcdavidev/spellbook): my developer grimoire
+
+The **spellbookx** suite: opinionated `@dcdavidev` configs, plugins and CLIs for ESLint, Prettier, CSpell, Commitlint, czg, EditorConfig, TypeScript and VS Code. One command sets them all up in a project:
+
+<p>
+  <a href="https://www.npmjs.com/package/@dcdavidev/spellbookx"><img src="https://img.shields.io/npm/v/@dcdavidev/spellbookx?label=spellbookx&color=ff6ec7" alt="spellbookx version" /></a>
+  <a href="https://www.npmjs.com/package/@dcdavidev/spellbookx"><img src="https://img.shields.io/npm/dw/@dcdavidev/spellbookx?color=302b63" alt="spellbookx weekly downloads" /></a>
+  <a href="https://www.npmjs.com/package/@dcdavidev/eslint-plugin"><img src="https://img.shields.io/npm/v/@dcdavidev/eslint-plugin?label=eslint-plugin&color=ff6ec7" alt="eslint-plugin version" /></a>
+  <a href="https://www.npmjs.com/package/@dcdavidev/eslint-plugin"><img src="https://img.shields.io/npm/dw/@dcdavidev/eslint-plugin?color=302b63" alt="eslint-plugin weekly downloads" /></a>
+</p>
+
+```sh
+pnpm dlx @dcdavidev/spellbookx init
+```
+
+#### 📦 Templates
+
+Start a new project with the spellbook suite already set up:
+
+| Template                                                                                              | What you get                                          |
+| :---------------------------------------------------------------------------------------------------- | :---------------------------------------------------- |
+| [spellbook-template-monorepo](https://github.com/dcdavidev/spellbook-template-monorepo)               | Turborepo + pnpm monorepo for packages and apps.      |
+| [spellbook-template-singlerepo](https://github.com/dcdavidev/spellbook-template-singlerepo)           | Single-package Turborepo.                             |
+| [spellbook-template-nextjs](https://github.com/dcdavidev/spellbook-template-nextjs)                   | Next.js App Router app on a single-package Turborepo. |
+| [spellbook-template-nextjs-monorepo](https://github.com/dcdavidev/spellbook-template-nextjs-monorepo) | Turborepo + pnpm monorepo with two Next.js 16 apps.   |
+
+#### 🛠️ More
+
+| Project                                         | What it does                                                         |
+| :---------------------------------------------- | :------------------------------------------------------------------- |
+| [dropdx](https://github.com/dcdavidev/dropdx)   | Releases npm packages with one command and little configuration.     |
+| [wnodex](https://github.com/dcdavidev/wnodex)   | An extensible Express.js server class built for quick customization. |
+| [sidenav](https://github.com/dcdavidev/sidenav) | Sidebars for web apps.                                               |
 
 ---
 
@@ -76,15 +116,6 @@ const dave = {
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=dcdavidev&theme=radical&hide_border=true&background=0d1117" alt="Contribution streak" />
-</p>
-
-<!-- The snake is generated daily by .github/workflows/snake.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcdavidev/dcdavidev/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dcdavidev/dcdavidev/output/github-snake.svg" />
-    <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/dcdavidev/dcdavidev/output/github-snake.svg" />
-  </picture>
 </p>
 
 ---

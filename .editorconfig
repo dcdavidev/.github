@@ -58,6 +58,18 @@ indent_size=2
 indent_style=space
 indent_size=2
 
+# Rust (rustfmt defaults)
+[*.rs]
+indent_style=space
+indent_size=4
+max_line_length=100
+
+# Python (PEP 8, Ruff defaults)
+[*.py]
+indent_style=space
+indent_size=4
+max_line_length=88
+
 # Makefiles require hard tabs
 [Makefile]
 indent_style=tab

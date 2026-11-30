@@ -23,7 +23,6 @@ coverage
 
 # Build Outputs
 .next/
-*.tsbuildinfo
 out/
 build
 dist

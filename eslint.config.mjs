@@ -1,4 +1,8 @@
-import { defineConfig } from 'eslint/config';
-import spellbookx from 'eslint-plugin-spellbookx';
+/**
+ * @file ESLint flat configuration for the repository.
+ */
 
-export default defineConfig([spellbookx.configs['recommended-spellcheck']]);
+import { defineConfig } from 'eslint/config';
+import dcdavidev from '@dcdavidev/eslint-plugin';
+
+export default defineConfig([dcdavidev.configs.recommended]);

@@ -1,0 +1,49 @@
+name: 🐛 Bug Report
+description: Report something that does not work as expected.
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Search the existing issues first to make sure it has not been reported.
+  - type: input
+    id: version
+    attributes:
+      label: 🏷️ Version or Commit
+      description: The package version, or the commit of the repository.
+      placeholder: 1.2.3 or a1b2c3d
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 🧙 What Happened?
+      description: Describe what you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 🔁 Steps to Reproduce
+      description: Include the smallest example that shows the problem.
+      placeholder: |
+        1. Install ...
+        2. Add this configuration ...
+        3. Run ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 📜 Logs or Error Output
+      description: Paste any relevant output. It is formatted as code automatically.
+      render: shell
+  - type: textarea
+    id: environment
+    attributes:
+      label: 💻 Environment
+      description: Your runtime and package manager versions and your operating system.
+      placeholder: |
+        Node.js: 26.0.0
+        pnpm: 12.23.0
+        OS: Ubuntu 24.04
