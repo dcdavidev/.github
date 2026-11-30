@@ -13,6 +13,7 @@
   <a href="https://x.com/dcdavidev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://medium.com/@dcdavidev"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://youtube.com/@meldincomusic"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://suno.com/@meldinco"><img src="https://img.shields.io/badge/Suno-000000?style=for-the-badge&logo=suno&logoColor=white" alt="Suno" /></a>
 </p>
 
 ---
@@ -116,6 +117,37 @@ Start a new project with the spellbook suite already set up:
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=dcdavidev&theme=radical&hide_border=true&background=0d1117" alt="Contribution streak" />
+</p>
+
+---
+
+### `$ ls ~/music`
+
+<p align="center">
+  When I'm not compiling code, I compose music as <b>Meldinco</b>.
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://suno.com/album/154269ac-46df-4156-a167-65fa42d7be9c"><img width="220" src="https://cdn2.suno.ai/8028a6e4.jpeg" alt="Latent Signals album cover" /></a>
+      <br />
+      <b>💿 Latent Signals</b>
+      <br />
+      <sub>album</sub>
+    </td>
+    <td align="center">
+      <a href="https://suno.com/song/6da0351f-11c6-494c-86a6-b31289f44f31"><img width="220" src="https://cdn2.suno.ai/image_large_6da0351f-11c6-494c-86a6-b31289f44f31.jpeg" alt="Beautiful in the Wreckage cover" /></a>
+      <br />
+      <b>🎵 Beautiful in the Wreckage</b>
+      <br />
+      <sub>single</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://suno.com/@meldinco"><b>▶ Listen to everything on Suno</b></a>
 </p>
 
 ---
