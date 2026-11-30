@@ -144,6 +144,22 @@ Start a new project with the spellbook suite already set up:
       <sub>single</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <a href="https://suno.com/song/fb770647-3298-4fad-8dee-62729511cbab"><img width="220" src="https://cdn2.suno.ai/image_large_fb770647-3298-4fad-8dee-62729511cbab.jpeg" alt="I Still Got Room cover" /></a>
+      <br />
+      <b>🎵 I Still Got Room</b>
+      <br />
+      <sub>single</sub>
+    </td>
+    <td align="center">
+      <a href="https://suno.com/song/d0a14de2-822c-49e8-b40d-b36f9ec1e843"><img width="220" src="https://cdn2.suno.ai/image_large_d0a14de2-822c-49e8-b40d-b36f9ec1e843.jpeg" alt="grim smile cover" /></a>
+      <br />
+      <b>🎵 grim smile</b>
+      <br />
+      <sub>single</sub>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
